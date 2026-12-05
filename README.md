@@ -1,22 +1,9 @@
-# GFRC Pro · website público
+# GFRC Pro 1.0.0 · Build 28
 
-Conteúdo estático para o repositório [gfrcpro/gfrcpro.github.io](https://github.com/gfrcpro/gfrcpro.github.io).
-O endereço de GitHub Pages previsto é `https://gfrcpro.github.io/` após a ativação
-do serviço. A política e os termos estão disponíveis em português brasileiro,
-inglês, espanhol, chinês simplificado, japonês e russo, com leitura sem JavaScript.
+Site estático para https://gfrcpro.github.io/. A apresentação descreve a Build 28 homologada e a preparação da edição sem publicidade para teste fechado na Google Play. As páginas legais corrigidas têm versões em português brasileiro, inglês e espanhol. Chinês simplificado, japonês e russo continuam disponíveis nas páginas legais.
 
-## Publicação manual
+## Atualização manual pelo Termux
 
-1. Extraia os arquivos na raiz de `main`, incluindo `.nojekyll`.
-2. Em **Settings → Pages**, escolha **Deploy from a branch**, `main` e `/(root)`.
-3. Após a implantação, confirme o acesso público por HTTPS. Acesse as páginas
-   legais e confirme que exigem somente um navegador comum.
-4. Complete os dados legais e comerciais antes de usar o site para submissão
-   da edição comercial.
+Extraia o ZIP em uma pasta temporária e revise os arquivos antes de sincronizá-los na raiz do checkout oficial. A cópia parte do commit público 4df8cce. Se o checkout local tiver commits ainda não publicados, compare as diferenças antes de substituir arquivos. Preserve a configuração de GitHub Pages e o domínio atual. Os arquivos app-ads.txt, google7b2ecab017a87b84.html e o diretório updates foram preservados.
 
-O arquivo `/app-ads.txt` aguarda a linha completa fornecida pelo painel AdMob.
-Quando o proprietário a confirmar, publique o arquivo como texto simples na
-raiz e verifique pelo painel. O catálogo de atualização independente também
-aguarda configuração e publicação autorizada. Consulte `updates/README.md`.
-
-As capturas mostram a versão Public 1.3.2 em Android simulado.
+Se estiver atualizando pelo checkout existente, remova os arquivos antigos que não fazem parte do ZIP: assets/app-home.png, assets/app-pairing.png, assets/catalog.js e assets/demo.svg. Revise git status e só publique após aprovação. Este pacote não contém um APK nem um catálogo de atualização publicado.
